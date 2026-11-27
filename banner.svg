@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 200" width="100%" height="200">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#161b22" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="860" height="200" rx="8" fill="#0d1117" />
+  <rect width="860" height="200" rx="8" fill="url(#grid)" />
+  <rect x="0.5" y="0.5" width="859" height="199" rx="8" fill="none" stroke="#30363d" stroke-width="1" />
+
+  
+  <rect x="28" y="34" width="4" height="132" rx="2" fill="#2f81f7" />
+
+  
+  <text x="48" y="50" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.5">
+    SYSTEMS // NETWORKS // SECURITY
+  </text>
+  <text x="48" y="88" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="0.5">
+    Ethan Burnet
+  </text>
+  <text x="48" y="114" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">
+    Architecture Système &amp; Réseau (RNCP 7) — École 42 Angoulême
+  </text>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#c9d1d9">
+    <rect x="48" y="136" width="118" height="24" rx="4" fill="#161b22" stroke="#30363d" />
+    <text x="107" y="152" text-anchor="middle">C / ASM x86-64</text>
+
+    <rect x="176" y="136" width="124" height="24" rx="4" fill="#161b22" stroke="#30363d" />
+    <text x="238" y="152" text-anchor="middle">Linux / Kernel</text>
+
+    <rect x="310" y="136" width="146" height="24" rx="4" fill="#161b22" stroke="#30363d" />
+    <text x="383" y="152" text-anchor="middle">Docker / K3s / Azure</text>
+
+    <rect x="466" y="136" width="128" height="24" rx="4" fill="#161b22" stroke="#30363d" />
+    <text x="530" y="152" text-anchor="middle">AppSec &amp; Binary</text>
+  </g>
+
+  
+  <rect x="626" y="34" width="206" height="132" rx="6" fill="#161b22" stroke="#30363d" />
+  <circle cx="642" cy="49" r="4" fill="#484f58" />
+  <circle cx="655" cy="49" r="4" fill="#484f58" />
+  <circle cx="668" cy="49" r="4" fill="#484f58" />
+  <line x1="626" y1="62" x2="832" y2="62" stroke="#30363d" stroke-width="1" />
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    <text x="640" y="83" fill="#58a6ff">$ id</text>
+    <text x="640" y="100" fill="#c9d1d9">loc: Niort / Angoulême</text>
+    <text x="640" y="117" fill="#c9d1d9">exp: MAIF Digital Factory</text>
+    <text x="640" y="134" fill="#3fb950">status: open to work</text>
+    <text x="640" y="151" fill="#8b949e">contract: alternance / stage</text>
+  </g>
+</svg>
